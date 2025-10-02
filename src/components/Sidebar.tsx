@@ -27,7 +27,7 @@ export function Sidebar(_: SidebarProps) {
         )}
         <button
           onClick={toggleCollapse}
-          className="p-2 rounded hover:bg-gray-200 transition-colors"
+          className="p-2 rounded hover:bg-gray-200 transition-colors cursor-pointer"
         >
           <FaBars size={20} color="#1f1f1f" />
         </button>

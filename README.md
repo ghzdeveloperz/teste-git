@@ -4,12 +4,8 @@ Este projeto passou por uma atualização significativa no dashboard, melhorando
 
 ## Principais Melhorias
 
-- Layout moderno e responsivo.
-- Cards de informações com bordas arredondadas e visual limpo.
-- Integração de cores e tipografia consistente.
-- Barra lateral (Sidebar) com colapso automático para otimização do espaço.
-- Ícones intuitivos para facilitar a navegação.
-- Melhor organização dos dados exibidos no dashboard.
+- tudo da atualização anterior
+- cursor pointer da barra da side bar
 
 ## Tecnologias Utilizadas
 
